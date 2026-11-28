@@ -59,6 +59,7 @@ export const navOwner: Record<SectionKey, SectionKey> = {
 
 export const routes = {
   home: (locale: Locale) => (locale === "es" ? "/es" : "/en"),
+  potentialProjects: (locale: Locale) => locale === "es" ? "/es/nuevos-posibles-proyectos" : "/nuevos-posibles-proyectos",
   project: (locale: Locale, slug: string) =>
     locale === "es" ? `/es/proyectos/${slug}` : `/en/projects/${slug}`,
   section: (locale: Locale, key: SectionKey, fromHome: boolean) => {

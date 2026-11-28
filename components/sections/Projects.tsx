@@ -1,9 +1,10 @@
-import { Info } from "lucide-react";
+import { ArrowRight, Info } from "lucide-react";
 import { ProjectCard } from "@/components/ui/ProjectCard";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { AnimatedReveal } from "@/components/ui/AnimatedReveal";
 import { projects } from "@/data/projects";
-import { sectionIds } from "@/data/navigation";
+import { routes, sectionIds } from "@/data/navigation";
+import { ButtonLink } from "@/components/ui/Button";
 import type { Dictionary } from "@/data/dictionary";
 import type { Locale } from "@/lib/i18n";
 
@@ -45,6 +46,11 @@ export function Projects({ locale, dict }: ProjectsProps) {
           </AnimatedReveal>
         ))}
       </ul>
+      <div className="mt-8 flex justify-end">
+        <ButtonLink href={routes.potentialProjects(locale)} variant="secondary" icon={<ArrowRight aria-hidden="true" className="btn-arrow-right size-4" />}>
+          {dict.potentialProjects}
+        </ButtonLink>
+      </div>
     </section>
   );
 }

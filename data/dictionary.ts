@@ -34,6 +34,7 @@ const es = {
     technologies: "Tecnologías",
     demo: "Demo",
     inDevelopment: "En desarrollo",
+    potentialProjects: "Explorar ideas de proyectos",
   },
   skills: {
     title: "Skills técnicas",
@@ -132,6 +133,7 @@ const en: Dictionary = {
     technologies: "Technologies",
     demo: "Demo",
     inDevelopment: "In development",
+    potentialProjects: "Explore project ideas",
   },
   skills: {
     title: "Technical skills",

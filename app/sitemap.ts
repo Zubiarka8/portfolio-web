@@ -34,5 +34,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }));
   });
 
-  return [home, homeEn, ...projectEntries];
+  const ideaLanguages = { es: absoluteUrl(routes.potentialProjects("es")), en: absoluteUrl(routes.potentialProjects("en")) };
+  const ideaEntries = (["es", "en"] as const).map((locale) => ({
+    url: ideaLanguages[locale], changeFrequency: "monthly" as const, priority: 0.6,
+    alternates: { languages: ideaLanguages },
+  }));
+  return [home, homeEn, ...ideaEntries, ...projectEntries];
 }
